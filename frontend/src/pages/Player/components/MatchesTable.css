@@ -1,0 +1,21 @@
+.matches-table-wrapper {
+  overflow-x: auto;
+}
+
+.matches-table {
+  min-width: 700px;
+}
+
+.result-win {
+  color: var(--accent-green);
+  font-weight: 600;
+}
+
+.result-loss {
+  color: var(--accent-red);
+  font-weight: 600;
+}
+
+.clickable-row {
+  cursor: pointer;
+}

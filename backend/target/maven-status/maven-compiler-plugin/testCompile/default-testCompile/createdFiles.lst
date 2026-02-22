@@ -1,0 +1,6 @@
+com\dotastats\controller\PlayerControllerTest.class
+com\dotastats\service\PlayerServiceTest.class
+com\dotastats\controller\SearchControllerTest.class
+com\dotastats\service\DashboardServiceTest.class
+com\dotastats\controller\StatsControllerTest.class
+com\dotastats\DotaStatsApplicationTests.class

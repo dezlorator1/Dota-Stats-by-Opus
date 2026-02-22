@@ -1,0 +1,17 @@
+.heroes-table-wrapper {
+  overflow-x: auto;
+}
+
+.heroes-table {
+  min-width: 800px;
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color var(--transition);
+}
+
+.sortable:hover {
+  color: var(--accent-blue);
+}

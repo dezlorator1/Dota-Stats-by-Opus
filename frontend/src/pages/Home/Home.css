@@ -1,0 +1,19 @@
+.home-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.home-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+}
+
+.home-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}

@@ -1,0 +1,49 @@
+.player-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.player-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+}
+
+.player-info {
+  flex: 1;
+}
+
+.player-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.player-rank {
+  color: var(--accent-gold);
+  font-size: 14px;
+}
+
+.btn-refresh {
+  padding: 8px 20px;
+  background: var(--accent-blue);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity var(--transition);
+}
+
+.btn-refresh:hover {
+  opacity: 0.85;
+}
+
+.btn-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

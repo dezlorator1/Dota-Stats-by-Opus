@@ -1,0 +1,36 @@
+.language-switcher {
+  display: flex;
+  gap: 2px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 2px;
+}
+
+.language-switcher-btn {
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 6px;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  letter-spacing: 0.05em;
+}
+
+.language-switcher-btn:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-hover);
+}
+
+.language-switcher-btn--active {
+  background-color: var(--accent-blue);
+  color: #fff;
+}
+
+.language-switcher-btn--active:hover {
+  background-color: var(--accent-blue);
+  color: #fff;
+}

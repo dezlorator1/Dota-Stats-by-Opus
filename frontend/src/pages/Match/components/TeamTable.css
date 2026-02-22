@@ -1,0 +1,59 @@
+.team-table-section {
+  margin-bottom: 24px;
+}
+
+.team-name-radiant {
+  color: var(--accent-green);
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.team-name-dire {
+  color: var(--accent-red);
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.team-table-wrapper {
+  overflow-x: auto;
+}
+
+.team-table {
+  min-width: 900px;
+}
+
+.player-name-cell {
+  color: var(--accent-blue);
+  font-weight: 500;
+}
+
+.player-name-cell:hover {
+  text-decoration: underline;
+}
+
+.highlighted-row {
+  background: rgba(91, 156, 246, 0.1) !important;
+}
+
+.items-cell {
+  display: flex;
+  gap: 2px;
+}
+
+.item-slot {
+  width: 28px;
+  height: 20px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.item-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-slot.empty {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+}

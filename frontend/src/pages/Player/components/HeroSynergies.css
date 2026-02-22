@@ -1,0 +1,20 @@
+.hero-synergies {
+  padding: 20px;
+}
+
+.hero-synergies h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+}
+
+.synergies-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.synergy-half h4 {
+  font-size: 14px;
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+}

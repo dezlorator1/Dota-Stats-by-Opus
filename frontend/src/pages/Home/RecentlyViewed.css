@@ -1,0 +1,45 @@
+.recently-viewed h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.recently-viewed-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rv-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: background var(--transition);
+  min-width: 180px;
+}
+
+.rv-card:hover {
+  background: var(--bg-hover);
+}
+
+.rv-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.rv-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.rv-name {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.rv-date {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

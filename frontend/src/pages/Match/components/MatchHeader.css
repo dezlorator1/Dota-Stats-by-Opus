@@ -1,0 +1,44 @@
+.match-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 6px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 14px;
+  transition: all var(--transition);
+}
+
+.btn-back:hover {
+  color: var(--text-primary);
+  border-color: var(--accent-blue);
+}
+
+.match-result {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.match-result.radiant {
+  color: var(--accent-green);
+}
+
+.match-result.dire {
+  color: var(--accent-red);
+}
+
+.match-meta {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
